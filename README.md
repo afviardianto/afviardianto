@@ -64,7 +64,7 @@ Build intentionally. Verify rigorously. Evolve continuously.
 
 [ChatGPT](https://chatgpt.com/) · [OpenAI Codex](https://openai.com/codex/) · [Claude Code](https://code.claude.com/) · [Gemini CLI](https://github.com/google-gemini/gemini-cli) · [Google Antigravity](https://antigravity.google/) · [GitHub Copilot](https://github.com/features/copilot) · [v0 by Vercel](https://v0.app/)
 
-Human-controlled AI engineering, context engineering, agent orchestration, application prototyping and automated verification. MCP is an interoperability protocol, not a product in this list. This is a conceptual workflow, not a live integration status or vendor endorsement. Product logos are pending brand-asset review.
+Human-controlled AI engineering, context engineering, agent orchestration, application prototyping and automated verification. MCP is an interoperability protocol, not a product in this list. This is a conceptual workflow, not a live integration status or vendor endorsement. The diagrams use original generic functional icons, not vendor logos. Official brand assets remain pending qualification.
 
 ## 06 / Organization
 

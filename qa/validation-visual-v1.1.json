@@ -1,0 +1,21 @@
+{
+  "baseline": "1b6c25045041e9f93f94a8e4104bd3bc29d8f866",
+  "scope": "original generic functional icons, two themes, section 05 only",
+  "products": [
+    "ChatGPT",
+    "OpenAI Codex",
+    "Claude Code",
+    "Gemini CLI",
+    "Google Antigravity",
+    "GitHub Copilot",
+    "v0 by Vercel"
+  ],
+  "official_logos_integrated": 0,
+  "generic_icons": 7,
+  "static_checks": "seven labels per SVG, no external references or active elements, README outside section 05 unchanged",
+  "xml_parser": "NOT TESTED",
+  "rasterization": "NOT TESTED",
+  "github_render": "NOT TESTED",
+  "mobile": "NOT TESTED",
+  "prior_qa_preserved": true
+}
