@@ -1,0 +1,18 @@
+{
+  "release": "v1.1-partial",
+  "baseline": "e6d4ce94991efe9820b9abc82c95a50d3f8c01f7",
+  "source_zip_sha256": "af1d45c25ca4a0f0779aecc8a94b19157fcc40a4a90fc653634ff6fa19d2bd73",
+  "source_manifest": "17/17 PASS",
+  "svg_xml_and_rasterization": {
+    "dark": "PASS 800x520",
+    "light": "PASS 800x520"
+  },
+  "readme_local_refs": "9/9 PASS",
+  "section_scope": "PASS",
+  "seven_names": "PASS",
+  "vendor_logo_assets": "0/7 — HOLD",
+  "browser_render": "NOT TESTED",
+  "mobile_render": "NOT TESTED",
+  "historical_qa": "qa/validation.json (v1.0 only)",
+  "release_ready": false
+}

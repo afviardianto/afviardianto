@@ -59,10 +59,12 @@ Build intentionally. Verify rigorously. Evolve continuously.
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/diagrams/ai-ecosystem-dark.svg">
   <source media="(prefers-color-scheme: light)" srcset="assets/diagrams/ai-ecosystem-light.svg">
-  <img alt="Afvi coordinates ChatGPT, Codex, GitHub Copilot and MCP workflows" src="assets/diagrams/ai-ecosystem-light.svg" width="800">
+  <img alt="Afvi coordinates seven AI engineering tools: ChatGPT, OpenAI Codex, Claude Code, Gemini CLI, Google Antigravity, GitHub Copilot and v0 by Vercel" src="assets/diagrams/ai-ecosystem-light.svg" width="800">
 </picture>
 
-Human-controlled AI workflows, context engineering, agent orchestration, and automated verification. This diagram represents a conceptual workflow, not a live integration status.
+[ChatGPT](https://chatgpt.com/) · [OpenAI Codex](https://openai.com/codex/) · [Claude Code](https://code.claude.com/) · [Gemini CLI](https://github.com/google-gemini/gemini-cli) · [Google Antigravity](https://antigravity.google/) · [GitHub Copilot](https://github.com/features/copilot) · [v0 by Vercel](https://v0.app/)
+
+Human-controlled AI engineering, context engineering, agent orchestration, application prototyping and automated verification. MCP is an interoperability protocol, not a product in this list. This is a conceptual workflow, not a live integration status or vendor endorsement. Product logos are pending brand-asset review.
 
 ## 06 / Organization
 
