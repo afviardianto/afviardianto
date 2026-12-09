@@ -1,0 +1,114 @@
+{
+  "svg_checks": [
+    {
+      "file": "assets/banners/profile-dark.svg",
+      "render_size": [
+        1000,
+        320
+      ],
+      "status": "PASS"
+    },
+    {
+      "file": "assets/banners/profile-light.svg",
+      "render_size": [
+        1000,
+        320
+      ],
+      "status": "PASS"
+    },
+    {
+      "file": "assets/branding/logo-intelligence.svg",
+      "render_size": [
+        160,
+        110
+      ],
+      "status": "PASS"
+    },
+    {
+      "file": "assets/branding/logo-mono-black.svg",
+      "render_size": [
+        160,
+        110
+      ],
+      "status": "PASS"
+    },
+    {
+      "file": "assets/branding/logo-mono-white.svg",
+      "render_size": [
+        160,
+        110
+      ],
+      "status": "PASS"
+    },
+    {
+      "file": "assets/branding/logo-primary-dark.svg",
+      "render_size": [
+        160,
+        110
+      ],
+      "status": "PASS"
+    },
+    {
+      "file": "assets/branding/logo-primary-light.svg",
+      "render_size": [
+        160,
+        110
+      ],
+      "status": "PASS"
+    },
+    {
+      "file": "assets/branding/logo-terminal.svg",
+      "render_size": [
+        160,
+        110
+      ],
+      "status": "PASS"
+    },
+    {
+      "file": "assets/branding/logo-unified.svg",
+      "render_size": [
+        160,
+        110
+      ],
+      "status": "PASS"
+    },
+    {
+      "file": "assets/diagrams/ai-ecosystem-dark.svg",
+      "render_size": [
+        800,
+        320
+      ],
+      "status": "PASS"
+    },
+    {
+      "file": "assets/diagrams/ai-ecosystem-light.svg",
+      "render_size": [
+        800,
+        320
+      ],
+      "status": "PASS"
+    },
+    {
+      "file": "assets/diagrams/engineering-architecture-dark.svg",
+      "render_size": [
+        800,
+        420
+      ],
+      "status": "PASS"
+    },
+    {
+      "file": "assets/diagrams/engineering-architecture-light.svg",
+      "render_size": [
+        800,
+        420
+      ],
+      "status": "PASS"
+    }
+  ],
+  "readme_local_refs": 9,
+  "readme_refs_status": "PASS",
+  "counter_username_static_check": "PASS",
+  "github_render": "NOT TESTED",
+  "counter_live": "NOT TESTED",
+  "scope": "Local XML, static safety checks and CairoSVG rasterization; no visual GitHub acceptance."
+}
