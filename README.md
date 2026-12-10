@@ -45,7 +45,19 @@ Build intentionally. Verify rigorously. Evolve continuously.
 | Security | Secure by design |
 | Delivery | Progressive, reuse-first, sustainable |
 
-## 04 / Technology Stack
+## 04 / AI Engineering Ecosystem
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/diagrams/ai-ecosystem-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="assets/diagrams/ai-ecosystem-light.svg">
+  <img alt="Afvi coordinates seven AI engineering tools: ChatGPT, OpenAI Codex, Claude Code, Gemini CLI, Google Antigravity, GitHub Copilot and v0 by Vercel" src="assets/diagrams/ai-ecosystem-light.svg" width="800">
+</picture>
+
+[ChatGPT](https://chatgpt.com/) · [OpenAI Codex](https://openai.com/codex/) · [Claude Code](https://code.claude.com/) · [Gemini CLI](https://github.com/google-gemini/gemini-cli) · [Google Antigravity](https://antigravity.google/) · [GitHub Copilot](https://github.com/features/copilot) · [v0 by Vercel](https://v0.app/)
+
+Human-controlled AI engineering, context engineering, agent orchestration, application prototyping and automated verification. MCP is an interoperability protocol, not a product in this list. This is a conceptual workflow, not a live integration status or vendor endorsement. The diagrams use original generic functional icons, not vendor logos. Official brand assets remain pending qualification.
+
+## 05 / Technology Stack
 
 | Area | Technologies |
 | --- | --- |
@@ -83,18 +95,6 @@ Build intentionally. Verify rigorously. Evolve continuously.
 | Payment | [![Google Pay](https://img.shields.io/badge/Google%20Pay-4285F4?logo=googlepay&logoColor=fff)](#) · [![MasterCard](https://img.shields.io/badge/MasterCard-EB001B?logo=mastercard&logoColor=fff)](#) · [![Visa](https://img.shields.io/badge/Visa-1A1F71?logo=visa&logoColor=fff)](#) · [![PayPal](https://img.shields.io/badge/PayPal-003087?logo=paypal&logoColor=fff)](#) · [![Stripe](https://img.shields.io/badge/Stripe-5851DD?logo=stripe&logoColor=fff)](#) · [![Shopify](https://img.shields.io/badge/Shopify-7AB55C?logo=shopify&logoColor=fff)](#)
 | Licenses | [![MIT License](https://img.shields.io/badge/MIT%20License-FFFFFF)](#) · [![Unlicense](https://img.shields.io/badge/Unlicense-FFFFFF?logo=unlicense&logoColor=#808080)](#) |
 | Social Media | [![AniList](https://img.shields.io/badge/AniList-02A9FF?logo=anilist&logoColor=fff)](#) · [![Bluesky](https://img.shields.io/badge/Bluesky-0285FF?logo=bluesky&logoColor=fff)](#) · [![Discord](https://img.shields.io/badge/Discord-%235865F2.svg?&logo=discord&logoColor=white)](#) · [![Facebook](https://img.shields.io/badge/Facebook-%231877F2.svg?logo=Facebook&logoColor=white)](#) · [![Flickr](https://img.shields.io/badge/Flickr-0063DC?logo=flickr&logoColor=fff)](#) · [![Gravatar](https://img.shields.io/badge/Gravatar-1E8CBE?logo=gravatar&logoColor=fff)](#) · [![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white)](#) · [![Linktree](https://img.shields.io/badge/LinkTree-1de9b6?logo=linktree&logoColor=white)](#) · [![LinkedIn](https://custom-icon-badges.demolab.com/badge/LinkedIn-0A66C2?logo=linkedin-white&logoColor=fff)](#) · [![Messenger](https://img.shields.io/badge/Messenger-00B2FF?logo=messenger&logoColor=white)](#) · [![Pinterest](https://img.shields.io/badge/Pinterest-%23E60023.svg?logo=Pinterest&logoColor=white)](#) · [![Quora](https://img.shields.io/badge/Quora-B92B27?logo=quora&logoColor=fff)](#) · [![Reddit](https://img.shields.io/badge/Reddit-FF4500?logo=reddit&logoColor=white)](#) · [![Stack Exchange](https://img.shields.io/badge/Stack%20Exchange-1E5397?logo=stackexchange&logoColor=fff)](#) · [![Stack Overflow](https://img.shields.io/badge/-Stack%20Overflow-FE7A16?logo=stack-overflow&logoColor=white)](#) · [![Telegram](https://img.shields.io/badge/Telegram-2CA5E0?logo=telegram&logoColor=white)](#) · [![Threads](https://img.shields.io/badge/Threads-000000?logo=Threads&logoColor=white)](#) · [![TikTok](https://img.shields.io/badge/TikTok-black?logo=tiktok&logoColor=white)](#) · [![Twitch](https://img.shields.io/badge/Twitch-%239146FF.svg?logo=Twitch&logoColor=white)](#) · [![X](https://img.shields.io/badge/X-%23000000.svg?logo=X&logoColor=white)](#) · [![YouTube](https://img.shields.io/badge/YouTube-%23FF0000.svg?logo=YouTube&logoColor=white)](#)
-
-## 05 / AI Engineering Ecosystem
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/diagrams/ai-ecosystem-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="assets/diagrams/ai-ecosystem-light.svg">
-  <img alt="Afvi coordinates seven AI engineering tools: ChatGPT, OpenAI Codex, Claude Code, Gemini CLI, Google Antigravity, GitHub Copilot and v0 by Vercel" src="assets/diagrams/ai-ecosystem-light.svg" width="800">
-</picture>
-
-[ChatGPT](https://chatgpt.com/) · [OpenAI Codex](https://openai.com/codex/) · [Claude Code](https://code.claude.com/) · [Gemini CLI](https://github.com/google-gemini/gemini-cli) · [Google Antigravity](https://antigravity.google/) · [GitHub Copilot](https://github.com/features/copilot) · [v0 by Vercel](https://v0.app/)
-
-Human-controlled AI engineering, context engineering, agent orchestration, application prototyping and automated verification. MCP is an interoperability protocol, not a product in this list. This is a conceptual workflow, not a live integration status or vendor endorsement. The diagrams use original generic functional icons, not vendor logos. Official brand assets remain pending qualification.
 
 ## 06 / Organization
 
