@@ -51,7 +51,7 @@ Build intentionally. Verify rigorously. Evolve continuously.
 | --- | --- |
 | Languages and runtime | TypeScript · JavaScript · Python · Node.js |
 | Applications | React · Next.js |
-| Data | PostgreSQL · Redis · SQLite |
+| Data | ![MySQL](https://img.shields.io/badge/mysql-4479A1.svg?style=flat-square&logo=mysql&logoColor=white) · ![Postgres](https://img.shields.io/badge/postgres-%23316192.svg?style=flat-square&logo=postgresql&logoColor=white) · ![Redis](https://img.shields.io/badge/redis-%23DD0031.svg?style=flat-square&logo=redis&logoColor=white) · ![SQLite](https://img.shields.io/badge/sqlite-%2307405e.svg?style=flat-square&logo=sqlite&logoColor=white) · ![MongoDB](https://img.shields.io/badge/MongoDB-%234ea94b.svg?style=flat-square&logo=mongodb&logoColor=white) |
 | Infrastructure | Docker · Git · GitHub Actions |
 
 ## 05 / AI Engineering Ecosystem
